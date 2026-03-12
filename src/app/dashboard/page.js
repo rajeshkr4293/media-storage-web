@@ -37,7 +37,7 @@ export default function Dashboard() {
   const uploadFile = async () => {
 
     if (!file) {
-      alert("Select a file first");
+      alert("Please select a file first");
       return;
     }
 
